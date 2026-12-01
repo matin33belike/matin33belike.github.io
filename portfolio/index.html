@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mateus Moreira da Silva – Portfólio</title>
+<meta name="description" content="Portfólio acadêmico de Mateus Moreira da Silva, Técnico em Informática no IFMS Nova Andradina.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+
+<header class="topo">
+  <a class="marca" href="#sobre">Mateus Moreira</a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" aria-label="Principal">
+    <a href="#sobre">Sobre</a>
+    <a href="#atividades">Atividades</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#eventos">Eventos</a>
+    <a href="#sites">Sites</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<main id="conteudo">
+<section id="sobre" class="hero">
+  <div class="hero-texto">
+    <p class="curso">Técnico em Informática · IFMS Nova Andradina</p>
+    <h1>Mateus Moreira da Silva</h1>
+    <p class="lead">Estudo informática no IFMS e trabalho principalmente com JavaScript, voltado ao desenvolvimento e ao consumo de APIs. Pesquiso como a inteligência artificial pode analisar vídeos para apoiar a educação digital, e esse trabalho ficou em 4º lugar na FECINOVA 2026.</p>
+    <p class="botoes"><a class="btn" href="#projetos">Ver projetos</a> <a class="btn sec" href="#contato">Entrar em contato</a></p>
+  </div>
+  <pre class="json" aria-label="Resumo em formato JSON"><code id="json"></code></pre>
+</section>
+
+<section id="atividades" class="bloco">
+  <h2>Atividades acadêmicas</h2>
+  <div>
+    <div class="filtros" role="group" aria-label="Filtrar atividades">
+      <button class="on" data-f="todas">Todas</button>
+      <button data-f="curso">Cursos</button>
+      <button data-f="trabalho">Trabalhos</button>
+      <button data-f="outra">Outras</button>
+    </div>
+    <ul class="lista">
+      <li data-t="curso"><h3>Curso Técnico em Informática</h3><p>Formação técnica no IFMS, campus Nova Andradina.</p></li>
+      <li data-t="trabalho"><h3>Pesquisa sobre análise de vídeos com IA</h3><p>Trabalho de pesquisa sobre mediação do conhecimento na educação digital. Detalhes na seção Projetos.</p></li>
+      <li data-t="outra"><h3>FECINOVA 2026</h3><p>Apresentação do projeto de pesquisa na feira, com premiação em 4º lugar.</p></li>
+      <li data-t="trabalho" class="todo"><h3>Adicione um trabalho</h3><p>Edite este item em index.html com o nome e a descrição de um trabalho da escola.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section id="projetos" class="bloco">
+  <h2>Projetos</h2>
+  <article class="destaque">
+    <h3>“Análise de vídeos por sistemas de inteligência artificial: uma abordagem para a mediação do conhecimento na educação digital”</h3>
+    <p>Projeto de pesquisa que investiga como sistemas de inteligência artificial podem analisar vídeos e ajudar a mediar o conhecimento em ambientes de educação digital.</p>
+    <p class="papel"><strong>Minha participação:</strong> <span class="todo">descreva aqui o que você fez (pesquisa, código, testes, apresentação).</span></p>
+  </article>
+</section>
+
+<section id="eventos" class="bloco">
+  <h2>Feiras e eventos</h2>
+  <article class="premio">
+    <p class="selo">4º lugar</p>
+    <div>
+      <h3>FECINOVA 2026</h3>
+      <p>Premiado em quarto lugar na categoria criatividade e inovação, com o projeto de análise de vídeos por inteligência artificial.</p>
+    </div>
+  </article>
+</section>
+
+<section id="sites" class="bloco">
+  <h2>Sites desenvolvidos</h2>
+  <div class="grade">
+    <article class="site">
+      <div class="thumb"><span>Mural de Avisos</span><img src="img/mural-de-avisos.png" alt="Captura de tela do Mural de Avisos" loading="lazy" onerror="this.remove()"></div>
+      <h3>Mural de Avisos</h3>
+      <p>Aplicação em React com cadastro, leitura, edição e exclusão de avisos (CRUD), consumindo a API JSONPlaceholder.</p>
+      <a class="link" href="#" data-sem-link>Link em breve</a>
+    </article>
+    <article class="site todo">
+      <div class="thumb"><span>Seu próximo site</span></div>
+      <h3>Adicione um site</h3>
+      <p>Copie este bloco, coloque uma captura de tela em img/ e o endereço do site no link.</p>
+      <a class="link" href="#" data-sem-link>Link em breve</a>
+    </article>
+  </div>
+</section>
+
+<section id="contato" class="bloco">
+  <h2>Habilidades e contato</h2>
+  <div>
+    <h3 class="sub">Tecnologias</h3>
+    <ul class="chips">
+      <li class="forte">JavaScript</li><li>APIs REST</li><li>HTML</li><li>CSS</li><li>Git</li>
+    </ul>
+    <h3 class="sub">Contato</h3>
+    <ul class="contatos">
+      <li><a href="mailto:moreiradasilvamateus214@gmail.com">moreiradasilvamateus214@gmail.com</a></li>
+      <li><a href="https://github.com/matin33belike" target="_blank" rel="noopener">github.com/matin33belike</a></li>
+      <li><a href="https://www.linkedin.com/in/mateusms3390" target="_blank" rel="noopener">linkedin.com/in/mateusms3390</a></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer><p>© <span id="ano"></span> Mateus Moreira da Silva · IFMS Nova Andradina</p></footer>
+</body>
+</html>
